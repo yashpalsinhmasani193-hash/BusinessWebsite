@@ -3,306 +3,727 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Business Website</title>
+
+    <meta name="description" content="MyBusiness - Professional and affordable websites for small businesses.">
+    <meta name="keywords" content="website design, business website, web design, affordable website">
+    <meta name="author" content="MyBusiness">
+
+    <title>MyBusiness | Grow Your Business Online</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-    <h2 class="logo">MyBusiness</h2>
+    <!-- ================= HEADER ================= -->
+    <header id="header">
 
-    <button class="menu-toggle" id="menuToggle">
-        ☰
-    </button>
+        <nav class="navbar">
 
-    <ul id="navMenu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#reviews">Reviews</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+            <a href="#home" class="logo">
+                My<span>Business</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+                ☰
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
     </header>
 
+
+    <!-- ================= HERO ================= -->
     <section id="home" class="hero">
-        <div>
-            <h1>Grow Your Business Online</h1>
-            <p>Professional and affordable websites for small businesses.</p>
-            <a href="#contact" class="btn">Get Started</a>
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                🚀 Helping Small Businesses Grow Online
+            </div>
+
+            <h1>
+                Grow Your Business
+                <span>Online</span>
+            </h1>
+
+            <p>
+                Professional, modern and affordable websites
+                designed to help your business attract more customers.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact" class="btn primary-btn">
+                    Get Started →
+                </a>
+
+                <a href="#services" class="btn secondary-btn">
+                    Explore Services
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Responsive</span>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>Online Presence</span>
+                </div>
+
+                <div>
+                    <strong>₹499+</strong>
+                    <span>Affordable Plans</span>
+                </div>
+
+            </div>
+
         </div>
+
     </section>
 
-    <section id="services">
-        <h2>Our Services</h2>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section">
+
+        <div class="section-heading">
+            <span class="section-tag">WHAT WE DO</span>
+            <h2>Our <span>Services</span></h2>
+            <p>
+                Everything you need to build a strong online presence.
+            </p>
+        </div>
 
         <div class="services-container">
 
-            <div class="card">
+            <div class="service-card">
+
+                <div class="service-icon">💻</div>
+
                 <h3>Website Design</h3>
-                <p>Modern and professional business websites.</p>
+
+                <p>
+                    Modern and professional websites designed
+                    specifically for your business.
+                </p>
+
+                <a href="#contact">Learn More →</a>
+
             </div>
 
-            <div class="card">
+
+            <div class="service-card featured-service">
+
+                <div class="service-icon">📈</div>
+
                 <h3>Business Promotion</h3>
-                <p>Help your business get more customers online.</p>
+
+                <p>
+                    Improve your online presence and help your
+                    business reach more potential customers.
+                </p>
+
+                <a href="#contact">Learn More →</a>
+
             </div>
 
-            <div class="card">
+
+            <div class="service-card">
+
+                <div class="service-icon">🛠️</div>
+
                 <h3>Website Support</h3>
-                <p>Updates and support for your business website.</p>
+
+                <p>
+                    Reliable updates, maintenance and support
+                    whenever your business website needs it.
+                </p>
+
+                <a href="#contact">Learn More →</a>
+
             </div>
 
         </div>
-    </section>
-     <section id="gallery">
-    <h2>Our Gallery</h2>
 
-    <div class="gallery-container">
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80" alt="Business Office">
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Business Workspace">
-        </div>
-
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Business Meeting">
-        </div>
-    </div>
-</section>
-<section id="reviews">
-    <h2>What Our Customers Say</h2>
-
-    <div class="reviews-container">
-
-        <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "Excellent service and very professional work.
-                Highly recommended!"
-            </p>
-            <h3>Rahul Patel</h3>
-            <span>Happy Customer</span>
-        </div>
-
-        <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "Very good experience. The service was fast,
-                simple and affordable."
-            </p>
-            <h3>Priya Shah</h3>
-            <span>Happy Customer</span>
-        </div>
-
-        <div class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>
-                "Professional work and great customer support.
-                I would definitely recommend them."
-            </p>
-            <h3>Amit Mehta</h3>
-            <span>Happy Customer</span>
-        </div>
-
-    </div>
-</section>
-<section id="pricing">
-    <h2>Our Pricing</h2>
-
-    <div class="pricing-container">
-
-        <div class="price-card">
-            <h3>Basic</h3>
-            <div class="price">₹499</div>
-            <p>Simple business website</p>
-            <p>3 Sections</p>
-            <p>Mobile Friendly</p>
-            <p>Basic Support</p>
-            <a href="#contact" class="price-btn">Choose Plan</a>
-        </div>
-
-        <div class="price-card popular">
-            <div class="popular-label">Most Popular</div>
-            <h3>Standard</h3>
-            <div class="price">₹999</div>
-            <p>Professional business website</p>
-            <p>5+ Sections</p>
-            <p>WhatsApp Button</p>
-            <p>Gallery & Reviews</p>
-            <a href="#contact" class="price-btn">Choose Plan</a>
-        </div>
-
-        <div class="price-card">
-            <h3>Premium</h3>
-            <div class="price">₹1,499</div>
-            <p>Complete business website</p>
-            <p>Multiple Sections</p>
-            <p>WhatsApp Integration</p>
-            <p>Priority Support</p>
-            <a href="#contact" class="price-btn">Choose Plan</a>
-        </div>
-
-    </div>
-</section>
-    <section id="about">
-        <h2>About Us</h2>
-        <p>
-            We create simple, modern and affordable websites
-            for small businesses and individuals.
-        </p>
     </section>
 
-    <section id="contact">
-    <h2>Get In Touch</h2>
-    <p class="contact-subtitle">
-        Have a question or want to work with us? Send us a message.
-    </p>
 
-    <div class="contact-container">
+    <!-- ================= GALLERY ================= -->
+    <section id="gallery" class="section gallery-section">
 
-        <div class="contact-info">
+        <div class="section-heading">
+            <span class="section-tag">OUR WORK</span>
+            <h2>Our <span>Gallery</span></h2>
+            <p>
+                A glimpse of modern business environments and ideas.
+            </p>
+        </div>
 
-            <div class="contact-box">
-                <div class="contact-icon">📞</div>
-                <div>
-                    <h3>Phone</h3>
-                    <p>+91 99999 99999</p>
+        <div class="gallery-container">
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=80"
+                    alt="Modern Business Office"
+                    loading="lazy"
+                >
+                <div class="gallery-overlay">
+                    <span>Modern Office</span>
                 </div>
             </div>
 
-            <div class="contact-box">
-                <div class="contact-icon">📧</div>
-                <div>
-                    <h3>Email</h3>
-                    <p>business@example.com</p>
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80"
+                    alt="Business Workspace"
+                    loading="lazy"
+                >
+                <div class="gallery-overlay">
+                    <span>Creative Workspace</span>
                 </div>
             </div>
 
-            <div class="contact-box">
-                <div class="contact-icon">📍</div>
-                <div>
-                    <h3>Address</h3>
-                    <p>Your Business Address</p>
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80"
+                    alt="Business Meeting"
+                    loading="lazy"
+                >
+                <div class="gallery-overlay">
+                    <span>Business Meeting</span>
                 </div>
             </div>
-
-            <a
-                href="https://wa.me/919999999999"
-                target="_blank"
-                class="direct-whatsapp"
-            >
-                💬 Chat Directly on WhatsApp
-            </a>
-            <div class="map-box">
-    <h3>Find Us</h3>
-
-    <iframe
-        src="https://www.google.com/maps?q=srp-grup-1,lalbag,Vadodara,Gujarat,India&output=embed"
-        width="100%"
-        height="250"
-        style="border:0;"
-        allowfullscreen=""
-        loading="lazy">
-    </iframe>
-</div>
 
         </div>
 
-        <div class="contact-form-box">
+    </section>
 
-            <form id="contactForm">
 
-                <label for="name">Your Name</label>
-                <input
-                    type="text"
-                    id="name"
-                    placeholder="Enter your name"
-                    required
-                >
+    <!-- ================= REVIEWS ================= -->
+    <section id="reviews" class="section">
 
-                <label for="email">Email Address</label>
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="Enter your email"
-                    required
-                >
+        <div class="section-heading">
+            <span class="section-tag">TESTIMONIALS</span>
+            <h2>What Our <span>Customers Say</span></h2>
+            <p>
+                Real-looking sample testimonials for your website design.
+            </p>
+        </div>
 
-                <label for="message">Your Message</label>
-                <textarea
-                    id="message"
-                    placeholder="How can we help you?"
-                    required
-                ></textarea>
+        <div class="reviews-container">
 
-                <button type="submit">
-                    Send on WhatsApp
-                </button>
+            <div class="review-card">
 
-            </form>
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Excellent service and very professional work.
+                    Highly recommended!"
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">R</div>
+
+                    <div>
+                        <h3>Rahul Patel</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Very good experience. The service was fast,
+                    simple and affordable."
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">P</div>
+
+                    <div>
+                        <h3>Priya Shah</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Professional work and great customer support.
+                    I would definitely recommend them."
+                </p>
+
+                <div class="review-user">
+                    <div class="avatar">A</div>
+
+                    <div>
+                        <h3>Amit Mehta</h3>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+
+            </div>
 
         </div>
 
-    </div>
-</section>
+    </section>
 
+
+    <!-- ================= PRICING ================= -->
+    <section id="pricing" class="section pricing-section">
+
+        <div class="section-heading">
+            <span class="section-tag">SIMPLE PRICING</span>
+            <h2>Choose Your <span>Plan</span></h2>
+            <p>
+                Affordable plans for businesses of every size.
+            </p>
+        </div>
+
+        <div class="pricing-container">
+
+            <!-- BASIC -->
+            <div class="price-card">
+
+                <h3>Basic</h3>
+
+                <p class="price-description">
+                    Perfect for getting started
+                </p>
+
+                <div class="price">
+                    ₹499
+                </div>
+
+                <div class="price-line"></div>
+
+                <ul>
+                    <li>✓ Simple Business Website</li>
+                    <li>✓ Up to 3 Sections</li>
+                    <li>✓ Mobile Friendly</li>
+                    <li>✓ Basic Support</li>
+                </ul>
+
+                <a href="#contact" class="price-btn">
+                    Choose Basic
+                </a>
+
+            </div>
+
+
+            <!-- STANDARD -->
+            <div class="price-card popular">
+
+                <div class="popular-label">
+                    MOST POPULAR
+                </div>
+
+                <h3>Standard</h3>
+
+                <p class="price-description">
+                    Best for growing businesses
+                </p>
+
+                <div class="price">
+                    ₹999
+                </div>
+
+                <div class="price-line"></div>
+
+                <ul>
+                    <li>✓ Professional Website</li>
+                    <li>✓ 5+ Sections</li>
+                    <li>✓ WhatsApp Button</li>
+                    <li>✓ Gallery & Reviews</li>
+                </ul>
+
+                <a href="#contact" class="price-btn">
+                    Choose Standard
+                </a>
+
+            </div>
+
+
+            <!-- PREMIUM -->
+            <div class="price-card">
+
+                <h3>Premium</h3>
+
+                <p class="price-description">
+                    Complete business solution
+                </p>
+
+                <div class="price">
+                    ₹1,499
+                </div>
+
+                <div class="price-line"></div>
+
+                <ul>
+                    <li>✓ Complete Website</li>
+                    <li>✓ Multiple Sections</li>
+                    <li>✓ WhatsApp Integration</li>
+                    <li>✓ Priority Support</li>
+                </ul>
+
+                <a href="#contact" class="price-btn">
+                    Choose Premium
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section about-section">
+
+        <div class="about-container">
+
+            <div class="about-content">
+
+                <span class="section-tag">ABOUT US</span>
+
+                <h2>
+                    We Help Small Businesses
+                    <span>Go Digital.</span>
+                </h2>
+
+                <p>
+                    We create simple, modern and affordable websites
+                    for small businesses and individuals who want to
+                    build a strong online presence.
+                </p>
+
+                <p>
+                    Our goal is simple — make professional websites
+                    accessible to everyone without complicated pricing.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">
+                    Work With Us →
+                </a>
+
+            </div>
+
+            <div class="about-box">
+
+                <div class="about-icon">🌐</div>
+
+                <h3>Your Business</h3>
+
+                <p>
+                    Deserves a professional online presence.
+                </p>
+
+                <div class="about-mini-stats">
+                    <div>
+                        <strong>Modern</strong>
+                        <span>Design</span>
+                    </div>
+
+                    <div>
+                        <strong>Fast</strong>
+                        <span>Performance</span>
+                    </div>
+
+                    <div>
+                        <strong>Easy</strong>
+                        <span>Support</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-heading">
+
+            <span class="section-tag">CONTACT US</span>
+
+            <h2>
+                Let's Work <span>Together</span>
+            </h2>
+
+            <p>
+                Have a question or want to build your website?
+                Send us a message.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFO -->
+            <div class="contact-info">
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">📞</div>
+
+                    <div>
+                        <h3>Phone</h3>
+                        <a href="tel:+917984320422">
+                            +91 79843 20422
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">💬</div>
+
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/917984320422"
+                           target="_blank">
+                            Chat with us
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">📧</div>
+
+                    <div>
+                        <h3>Email</h3>
+                        <a href="mailto:business@example.com">
+                            business@example.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">📍</div>
+
+                    <div>
+                        <h3>Location</h3>
+                        <p>Vadodara, Gujarat, India</p>
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="https://wa.me/917984320422"
+                    target="_blank"
+                    class="direct-whatsapp"
+                >
+                    💬 Chat Directly on WhatsApp
+                </a>
+
+
+                <div class="map-box">
+
+                    <h3>📍 Find Us</h3>
+
+                    <iframe
+                        src="https://www.google.com/maps?q=SRP%20Group%201%20Lalbagh%20Vadodara%20Gujarat%20India&output=embed"
+                        width="100%"
+                        height="240"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-box">
+
+                <h3>Send Us a Message</h3>
+
+                <p>
+                    Fill in the details and we'll connect with you on WhatsApp.
+                </p>
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="How can we help you?"
+                        required
+                    ></textarea>
+
+
+                    <button type="submit" class="submit-btn">
+                        Send on WhatsApp →
+                    </button>
+
+                </form>
+
+                <div id="formMessage"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
     <footer>
 
-    <div class="footer-container">
+        <div class="footer-container">
 
-        <div class="footer-column">
-            <h3>MyBusiness</h3>
-            <p>
-                Professional and affordable solutions
-                for your business.
-            </p>
-        </div>
+            <div class="footer-column">
 
-        <div class="footer-column">
-            <h3>Business Hours</h3>
-            <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
-            <p>Saturday: 9:00 AM - 5:00 PM</p>
-            <p>Sunday: Closed</p>
-        </div>
+                <a href="#home" class="footer-logo">
+                    My<span>Business</span>
+                </a>
 
-        <div class="footer-column">
-            <h3>Follow Us</h3>
+                <p>
+                    Professional and affordable solutions
+                    for your business.
+                </p>
 
-            <div class="footer-social">
-                <a href="#" target="_blank">Instagram</a>
-                <a href="#" target="_blank">Facebook</a>
-                <a href="#" target="_blank">YouTube</a>
             </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Business Hours</h3>
+
+                <p>Monday - Friday: 9 AM - 7 PM</p>
+                <p>Saturday: 9 AM - 5 PM</p>
+                <p>Sunday: Closed</p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Contact</h3>
+
+                <p>📞 +91 79843 20422</p>
+                <p>📧 business@example.com</p>
+
+                <a
+                    href="https://wa.me/917984320422"
+                    target="_blank"
+                    class="footer-whatsapp"
+                >
+                    💬 WhatsApp
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="footer-column">
-            <h3>Contact</h3>
-            <p>📞 +91 7984320422</p>
-            <p>📧 business@example.com</p>
 
-            <a
-                href="https://wa.me/7984320422"
-                target="_blank"
-                class="footer-whatsapp"
-            >
-                💬 WhatsApp
-            </a>
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear">2026</span> MyBusiness.
+                All Rights Reserved.
+            </p>
+
         </div>
 
-    </div>
+    </footer>
 
-    <div class="footer-bottom">
-        <p>© 2026 MyBusiness. All Rights Reserved.</p>
-    </div>
 
-</footer>
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a
+        href="https://wa.me/917984320422"
+        target="_blank"
+        class="floating-whatsapp"
+        aria-label="Chat on WhatsApp"
+    >
+        💬
+    </a>
+
+
+    <!-- ================= SCROLL TOP ================= -->
+
+    <button
+        id="scrollTop"
+        class="scroll-top"
+        aria-label="Scroll to top"
+    >
+        ↑
+    </button>
+
 
     <script src="script.js"></script>
 
